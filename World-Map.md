@@ -12,3 +12,5 @@ Terrain is a solid surface made up of blocks. Individual blocks are not individu
 
 # Structures
 Structures are entities that have a position in space but are locked to the terrain coordinate system. They can be multiple blocks in size, but each axis of their size must be a multiple of 1 block. Their axis of their position must also be a multiple of 1 block.
+
+While not mobile, structures can have complex state and behavior, making them ideal for things like storage crates and interactive machines.
